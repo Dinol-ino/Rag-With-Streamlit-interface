@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables — NEVER commit API keys
+.env
+
+# IDEs
+.idea/
+.vscode/
+
+# Qdrant local database files (binary, large)
+qdrant_storage/.qdrant_fs_check
+qdrant_storage/aliases/
+qdrant_storage/collections/
+qdrant_storage/raft_state.json
+qdrant_storage/.deleted/
+
+# Lock file (optional: remove if you want reproducible installs in CI)
+# uv.lock
